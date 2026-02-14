@@ -1,0 +1,574 @@
+{
+  "method": "Pattern Matching (Vocabulary + Regex)",
+  "total_samples": 767,
+  "results": [
+    {
+      "input": "Title:Nanostructured Tungstate-Derived Copper for Hydrogen Evolution Reaction and Electroreduction of CO2 in Sodium Hydroxide Solutions\nAbstract:Electroreduction of CO2 became an important topic recen...",
+      "reference": {
+        "materials": [
+          "CuWO4"
+        ],
+        "products": [
+          "nanostructured",
+          "CO"
+        ],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "CuO",
+          "Copper",
+          "copper",
+          "Co"
+        ],
+        "products": [
+          "CO",
+          "CO2"
+        ],
+        "efficiency": []
+      }
+    },
+    {
+      "input": "Title:Bifunctional Nickel-Nitrogen-Doped-Carbon-Supported Copper Electrocatalyst for CO2 Reduction\nAbstract:Bifunctionality is a key feature of many industrial catalysts, supported metal clusters and ...",
+      "reference": {
+        "materials": [
+          "Nickel-Nitrogen-Doped-Carbon-Supported Copper"
+        ],
+        "products": [
+          "The enhanced ethylene production metrics",
+          "obtained by virtue of the higher intrinsic activity of the Ni-N-C support",
+          "point out toward a synergistic action between the two catalytic functionalities"
+        ],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Ni",
+          "Co",
+          "nanoparticle",
+          "catalyst"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "C2H4",
+          "ethylene"
+        ],
+        "efficiency": []
+      }
+    },
+    {
+      "input": "Title:Highly Selective Electrocatalytic Reduction of CO2 into Methane on Cu-Bi Nanoalloys\nAbstract:Methane (CH4), the main component of natural gas, is one of the most valuable products facilitating e...",
+      "reference": {
+        "materials": [
+          "Cu-Bi"
+        ],
+        "products": [],
+        "efficiency": [
+          "70.6% at -1.2 V"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Fe",
+          "Cu-Bi"
+        ],
+        "products": [
+          "CO2",
+          "CH4",
+          "methane"
+        ],
+        "efficiency": [
+          "70.6%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Understanding How Atomic Sulfur Controls the Selectivity of the Electroreduction of CO2 to Formic Acid on Metallic Cu Surfaces\nAbstract:Electrochemical conversion of CO2 with renewable energy ha...",
+      "reference": {
+        "materials": [
+          "Cu"
+        ],
+        "products": [
+          "Formic Acid"
+        ],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu"
+        ],
+        "products": [
+          "CO2",
+          "formic acid",
+          "HCOOH"
+        ],
+        "efficiency": []
+      }
+    },
+    {
+      "input": "Title:Revisiting the Grain and Valence Effect of Oxide-Derived Copper on Electrocatalytic CO2 Reduction Using Single Crystal Cu(111) Foils\nAbstract:Oxide-derived Cu (OD-Cu) has been viewed as a highly...",
+      "reference": {
+        "materials": [
+          "Single Crystal Cu"
+        ],
+        "products": [],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "oxide"
+        ],
+        "products": [
+          "CO2",
+          "C2H4"
+        ],
+        "efficiency": []
+      }
+    },
+    {
+      "input": "Title:Mechanistic Insights into the Enhanced Activity and Stability of Agglomerated Cu Nanocrystals for the Electrochemical Reduction of Carbon Dioxide to n-Propanol\nAbstract:The reduction of carbon d...",
+      "reference": {
+        "materials": [
+          "Cu ; Methods: surface population of defect sites"
+        ],
+        "products": [],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Co"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "ethylene",
+          "propanol"
+        ],
+        "efficiency": [
+          "14%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Sulfide-Derived Copper for Electrochemical Conversion of CO2 to Formic Acid\nAbstract:The electrochemical CO2 reduction reaction (CO2RR) has gained attention recently due to rising concern over a...",
+      "reference": {
+        "materials": [
+          "sulfide-derived copper"
+        ],
+        "products": [
+          "formate"
+        ],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Co",
+          "catalyst"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "formate",
+          "formic acid"
+        ],
+        "efficiency": []
+      }
+    },
+    {
+      "input": "Title:Origin of the Selective Electroreduction of Carbon Dioxide to Formate by Chalcogen Modified Copper\nAbstract:The electrochemical reduction of atmospheric CO2 by renewable electricity opens new ro...",
+      "reference": {
+        "materials": [
+          "chalcogen modified copper"
+        ],
+        "products": [
+          "formate"
+        ],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Copper",
+          "copper",
+          "Co"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "formate"
+        ],
+        "efficiency": []
+      }
+    },
+    {
+      "input": "Title:Laser-Prepared CuZn Alloy Catalyst for Selective Electrochemical Reduction of CO2 to Ethylene\nAbstract:Laser ablation in liquid was used to prepare homogeneous copper-zinc alloy catalysts that e...",
+      "reference": {
+        "materials": [
+          "CuZn"
+        ],
+        "products": [],
+        "efficiency": [
+          "33.3% at a potential of -1.1 V (vs reversible hydrogen electrode)"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Co",
+          "CuZn",
+          "alloy",
+          "catalyst"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "C2H4",
+          "ethylene"
+        ],
+        "efficiency": [
+          "33.3%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Enhanced Electrochemical Methanation of Carbon Dioxide at the Single-Layer Hexagonal Boron Nitride/Cu Interfacial Perimeter\nAbstract:The electrochemical conversion of CO2 to valuable fuels is a ...",
+      "reference": {
+        "materials": [
+          "copper"
+        ],
+        "products": [],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Co",
+          "catalyst"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "CH4"
+        ],
+        "efficiency": [
+          "60%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Lewis Acid Site-Promoted Single-Atomic Cu Catalyzes Electrochemical CO2 Methanation\nAbstract:Developing an efficient catalyst for the electrocatalytic CO2 reduction reaction (CO2RR) is highly de...",
+      "reference": {
+        "materials": [
+          "ltrathin porous Al2O3 with enriched Lewis acid sites was explored as an anchor for Cu single atoms"
+        ],
+        "products": [],
+        "efficiency": [
+          "62"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Fe",
+          "catalyst"
+        ],
+        "products": [
+          "CO2",
+          "CH4"
+        ],
+        "efficiency": [
+          "62%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Enhanced CO2 Electrochemical Reduction Performance over Cu@AuCu Catalysts at High Noble Metal Utilization Efficiency\nAbstract:The electrochemical CO2 reduction reaction (CO2RR) represents a viab...",
+      "reference": {
+        "materials": [
+          "Au-Cu"
+        ],
+        "products": [
+          "core-shell structure"
+        ],
+        "efficiency": [
+          "94% and an MA(CO) of 439 mA/mg(Au) at -0.8 V (vs RHE)"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Au",
+          "Co",
+          "Fe",
+          "catalyst"
+        ],
+        "products": [
+          "CO",
+          "CO2"
+        ],
+        "efficiency": [
+          "17%",
+          "94%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Rapid and Scalable Synthesis of Cuprous Halide-Derived Copper Nano-Architectures for Selective Electrochemical Reduction of Carbon Dioxide\nAbstract:Electrochemical reduction of carbon dioxide (C...",
+      "reference": {
+        "materials": [
+          "Copper"
+        ],
+        "products": [
+          "CuI-derived Cu nanofibers"
+        ],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper"
+        ],
+        "products": [
+          "CO2",
+          "ethylene",
+          "ethane"
+        ],
+        "efficiency": []
+      }
+    },
+    {
+      "input": "Title:Structure-Sensitive CO2 Electroreduction to Hydrocarbons on Ultrathin 5-fold Twinned Copper Nanowires\nAbstract:Copper is uniquely active for the electrocatalytic reduction of carbon dioxide (CO2...",
+      "reference": {
+        "materials": [
+          "Copper"
+        ],
+        "products": [
+          "product selectivity on Cu NWs is highly dependent on morphological features"
+        ],
+        "efficiency": [
+          "55% Faradaic efficiency (FE) at -1.25 V versus reversible hydrogen electrode"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Fe",
+          "nanowire",
+          "oxide",
+          "catalyst"
+        ],
+        "products": [
+          "CO2",
+          "CH4",
+          "C2H4",
+          "ethylene",
+          "methane"
+        ],
+        "efficiency": [
+          "55%",
+          "5%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Cu3N Nanocubes for Selective Electrochemical Reduction of CO2 to Ethylene\nAbstract:Understanding the Cu-catalyzed electrochemical CO2 reduction reaction (CO2RR) under ambient conditions is both ...",
+      "reference": {
+        "materials": [
+          "Cu3N"
+        ],
+        "products": [
+          "nanocube"
+        ],
+        "efficiency": [
+          "-1.6 V (vs reversible hydrogen electrode (RHE)) with the Faradaic efficiency of 60%"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Co",
+          "catalyst"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "CH4",
+          "C2H4",
+          "ethylene"
+        ],
+        "efficiency": [
+          "60%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Copper Nanocubes for CO2 Reduction in Gas Diffusion Electrodes\nAbstract:Electroreduction of CO2 represents a promising solution for addressing the global challenges in energy and sustainability....",
+      "reference": {
+        "materials": [
+          "Copper"
+        ],
+        "products": [
+          "Cu nanocubes of similar to 70 nm in edge length are synthesized with {100} facets preferentially exposed on the surface"
+        ],
+        "efficiency": [
+          "60%"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "nanoparticle"
+        ],
+        "products": [
+          "CO2",
+          "C2H4",
+          "ethylene"
+        ],
+        "efficiency": [
+          "60%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Electrodeposited CuAgHg Multimetallic Thin Films for Improved CO2 Conversion: the Dramatic Impact of Hg Incorporation on Product Selectivity\nAbstract:The CO2 reduction reaction (CO2RR) remains a...",
+      "reference": {
+        "materials": [
+          "CuAgHg"
+        ],
+        "products": [],
+        "efficiency": [
+          "32%"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Co",
+          "catalyst"
+        ],
+        "products": [
+          "CO",
+          "CO2",
+          "ethylene",
+          "ethanol"
+        ],
+        "efficiency": [
+          "32%",
+          "41%",
+          "10%",
+          "100%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Compositional and Geometrical Effects of Bimetallic Cu-Sn Catalysts on Selective Electrochemical CO2 Reduction to CO\nAbstract:Electrochemical reduction of carbon dioxide (CO2) is a promising met...",
+      "reference": {
+        "materials": [
+          "Cu-Sn"
+        ],
+        "products": [
+          "CO",
+          "their composition and geometry through the fabrication of three-dimensional hierarchical (3D-h) Cu nanostructure and the solution-based coating of Sn nanoparticles (NPs)"
+        ],
+        "efficiency": [
+          "FECO of 98.6% at -0.45 V-RHE"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Co",
+          "Fe",
+          "Cu-Sn"
+        ],
+        "products": [
+          "CO",
+          "CO2"
+        ],
+        "efficiency": [
+          "23.4%",
+          "98.6%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Tunable Syngas Formation from Electrochemical CO2 Reduction on Copper Nanowire Arrays\nAbstract:Producing syngas from electrochemical reduction of CO2 by renewable energy offers an opportunity to...",
+      "reference": {
+        "materials": [
+          "Copper"
+        ],
+        "products": [
+          "Nanowire Arrays"
+        ],
+        "efficiency": []
+      },
+      "prediction": {
+        "materials": [
+          "Cu",
+          "Copper",
+          "copper",
+          "Co",
+          "nanowire",
+          "oxide"
+        ],
+        "products": [
+          "CO",
+          "CO2"
+        ],
+        "efficiency": [
+          "70%"
+        ]
+      }
+    },
+    {
+      "input": "Title:Electrocatalytic CO2 Reduction over Cu3P Nanoparticles Generated via a Molecular Precursor Route\nAbstract:The design of nanoparticles (NPs) with tailored morphologies and finely tuned electronic...",
+      "reference": {
+        "materials": [
+          "Cu3P"
+        ],
+        "products": [
+          "formate",
+          "we have established a solution-synthesis route utilizing a molecular precursor containing M-P bonds to generate solid metal phosphide NPs with controlled stoichiometry and morphology"
+        ],
+        "efficiency": [
+          "8%"
+        ]
+      },
+      "prediction": {
+        "materials": [
+          "Cu"
+        ],
+        "products": [
+          "CO2",
+          "formate"
+        ],
+        "efficiency": [
+          "8%"
+        ]
+      }
+    }
+  ]
+}

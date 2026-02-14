@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe -c \"from peft import PeftModel; print\\(''peft ok''\\)\")",
+      "Bash(.venv/Scripts/python.exe:*)",
+      "Bash(conda env:*)",
+      "Bash(where:*)",
+      "Bash(cmd.exe /c \"where python\")",
+      "Bash(cmd.exe /c \"where conda\")",
+      "Bash(/d/anaconda3/condabin/conda.bat info --envs)",
+      "Bash(/d/anaconda3/Scripts/conda.exe info:*)",
+      "Bash(C:/Users/ltian/.conda/envs/torch/python.exe -c \"from peft import PeftModel; print\\(''peft ok''\\); import torch; print\\(''torch ok''\\); from transformers import AutoTokenizer; print\\(''transformers ok''\\)\")",
+      "Bash(C:/Users/ltian/.conda/envs/torch/python.exe -m pip install:*)",
+      "Bash(C:/Users/ltian/.conda/envs/torch/python.exe:*)",
+      "Bash(python:*)"
+    ]
+  }
+}

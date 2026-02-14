@@ -1,0 +1,219 @@
+{
+  "timestamp": "2026-02-10T09:43:25",
+  "data_file": "data/instruction_tuning_data_json.json",
+  "val_ratio": 0.2,
+  "seed": 42,
+  "val_size": 154,
+  "base_model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "adapter_path": "lora_checkpoints_json",
+  "metrics": {
+    "materials": {
+      "precision_micro": 0.6142,
+      "recall_micro": 0.3887,
+      "f1_micro": 0.4761,
+      "f1_macro": 0.6262,
+      "exact_match_rate": 0.4286,
+      "tp": 199,
+      "fp": 125,
+      "fn": 313
+    },
+    "products": {
+      "precision_micro": 0.2145,
+      "recall_micro": 0.2518,
+      "f1_micro": 0.2317,
+      "f1_macro": 0.2303,
+      "exact_match_rate": 0.0584,
+      "tp": 351,
+      "fp": 1285,
+      "fn": 1043
+    },
+    "efficiency": {
+      "precision_micro": 0.4791,
+      "recall_micro": 0.4468,
+      "f1_micro": 0.4624,
+      "f1_macro": 0.4501,
+      "exact_match_rate": 0.4026,
+      "tp": 126,
+      "fp": 137,
+      "fn": 156
+    }
+  },
+  "examples": [
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"Copper-Bismuth\"], \"products\": [\"Microspheres\", \"Formate\"], \"efficiency\": [\"95% is obtained at -0.93 V versus reversible hydrogen electrode\"]}",
+      "prediction": "{\"materials\": [\"Copper-Bismuth\"], \"products\": [\"formate\"], \"efficiency\": [\"95%\"]}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "Copper-Bismuth",
+          "pred": "Copper-Bismuth",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "Microspheres Formate",
+          "pred": "formate",
+          "f1": 0.6667
+        },
+        "efficiency": {
+          "ref": "95% is obtained at -0.93 V versus reversible hydrogen electrode",
+          "pred": "95%",
+          "f1": 0.1818
+        }
+      }
+    },
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"Cu\"], \"products\": [\"Formic Acid\"], \"efficiency\": []}",
+      "prediction": "{\"materials\": [\"Cu\"], \"products\": [\"formic acid\"], \"efficiency\": []}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu",
+          "pred": "Cu",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "Formic Acid",
+          "pred": "formic acid",
+          "f1": 1.0
+        },
+        "efficiency": {
+          "ref": "",
+          "pred": "",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"copper-zinc\"], \"products\": [], \"efficiency\": [\"25%\"]}",
+      "prediction": "{\"materials\": [\"CuZn\"], \"products\": [\"Ethanol\", \"Ethylene\"], \"efficiency\": [\"9.2\"]}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "copper-zinc",
+          "pred": "CuZn",
+          "f1": 0.0
+        },
+        "products": {
+          "ref": "",
+          "pred": "Ethanol Ethylene",
+          "f1": 0.0
+        },
+        "efficiency": {
+          "ref": "25%",
+          "pred": "9.2",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"copper and reduced graphene oxide nanocomposite\"], \"products\": [\"HCOOH\", \"unique nanocomposite consisting of Cu nanoparticles (NPs) and reduced graphene oxide (rGO) supported on a Cu substrate\"], \"efficiency\": []}",
+      "prediction": "{\"materials\": [\"Cu\"], \"products\": [\"CO\", \"The optimized nanocomposite could effectively reduce CO2 to CO, HCOOH and CH4\"], \"efficiency\": [\"76.6%\"]}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "copper and reduced graphene oxide nanocomposite",
+          "pred": "Cu",
+          "f1": 0.0
+        },
+        "products": {
+          "ref": "HCOOH unique nanocomposite consisting of Cu nanoparticles (NPs) and reduced graphene oxide (rGO) supported on a Cu substrate",
+          "pred": "CO The optimized nanocomposite could effectively reduce CO2 to CO, HCOOH and CH4",
+          "f1": 0.2069
+        },
+        "efficiency": {
+          "ref": "",
+          "pred": "76.6%",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"Cu2Sb\"], \"products\": [\"CO\", \"The improving selectivity for CO could be attributed to the bimetallic effect and nanowire arrays structure\"], \"efficiency\": [\"86.5%\"]}",
+      "prediction": "{\"materials\": [\"Cu2Sb\"], \"products\": [\"CO\"], \"efficiency\": [\"86.5%\"]}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu2Sb",
+          "pred": "Cu2Sb",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "CO The improving selectivity for CO could be attributed to the bimetallic effect and nanowire arrays structure",
+          "pred": "CO",
+          "f1": 0.125
+        },
+        "efficiency": {
+          "ref": "86.5%",
+          "pred": "86.5%",
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"Cu\"], \"products\": [\"Under the excellent synergy between Cu and AFIL\", \"Cu-IL/GDL exhibits higher faradaic efficiency\"], \"efficiency\": [\"40.67%\"]}",
+      "prediction": "{\"materials\": [\"Cu (100) facet-enhanced ionic liquid/copper hybrid catalysis\"], \"products\": [\"CO2ER\"], \"efficiency\": [\"40.67%\"]}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu",
+          "pred": "Cu (100) facet-enhanced ionic liquid/copper hybrid catalysis",
+          "f1": 0.2
+        },
+        "products": {
+          "ref": "Under the excellent synergy between Cu and AFIL Cu-IL/GDL exhibits higher faradaic efficiency",
+          "pred": "CO2ER",
+          "f1": 0.0
+        },
+        "efficiency": {
+          "ref": "40.67%",
+          "pred": "40.67%",
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"Cu Modified TiO2\"], \"products\": [\"a Cu-TiO2 composite catalyst consisting of CuOx clusters or Cu nanoparticles (CuNPs)\", \"which are isolated on the TiO2 grain surface\"], \"efficiency\": [\"70%\"]}",
+      "prediction": "{\"materials\": [\"Cu\"], \"products\": [\"CuNPs\"], \"efficiency\": []}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu Modified TiO2",
+          "pred": "Cu",
+          "f1": 0.5
+        },
+        "products": {
+          "ref": "a Cu-TiO2 composite catalyst consisting of CuOx clusters or Cu nanoparticles (CuNPs) which are isolated on the TiO2 grain surface",
+          "pred": "CuNPs",
+          "f1": 0.1
+        },
+        "efficiency": {
+          "ref": "70%",
+          "pred": "",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Extract electrocatalyst information from the text. Return only valid JSON with keys materials, products, efficiency. Each key must map to an array of strings.",
+      "reference": "{\"materials\": [\"Cu\"], \"products\": [\"the very high and local electric fields achieved by an ordered Cu nanoneedle array leads to the accumulation of K+ ions\", \"which benefit both *CO adsorption and C-C coupling\"], \"efficiency\": [\"59%\"]}",
+      "prediction": "{\"materials\": [\"Cu\"], \"products\": [\"CO2 reduction performance tests indicate that an ordered nanoneedle array reaches a 59% Faraday efficiency for multicarbon products (FEC2) at -1.2 V (vs RHE)\"], \"efficiency\": [\"59%\"]}<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu",
+          "pred": "Cu",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "the very high and local electric fields achieved by an ordered Cu nanoneedle array leads to the accumulation of K+ ions which benefit both *CO adsorption and C-C coupling",
+          "pred": "CO2 reduction performance tests indicate that an ordered nanoneedle array reaches a 59% Faraday efficiency for multicarbon products (FEC2) at -1.2 V (vs RHE)",
+          "f1": 0.1569
+        },
+        "efficiency": {
+          "ref": "59%",
+          "pred": "59%",
+          "f1": 1.0
+        }
+      }
+    }
+  ]
+}

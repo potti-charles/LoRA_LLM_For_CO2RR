@@ -1,0 +1,219 @@
+{
+  "timestamp": "2026-02-10T19:03:09",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "data_file": "data/instruction_tuning_data_json.json",
+  "val_ratio": 0.2,
+  "seed": 42,
+  "val_size": 154,
+  "cpu_offload": false,
+  "metrics": {
+    "materials": {
+      "precision_micro": 0.4571,
+      "recall_micro": 0.4688,
+      "f1_micro": 0.4629,
+      "f1_macro": 0.4986,
+      "exact_match_rate": 0.0519,
+      "tp": 240,
+      "fp": 285,
+      "fn": 272
+    },
+    "products": {
+      "precision_micro": 0.2607,
+      "recall_micro": 0.061,
+      "f1_micro": 0.0988,
+      "f1_macro": 0.1636,
+      "exact_match_rate": 0.0779,
+      "tp": 85,
+      "fp": 241,
+      "fn": 1309
+    },
+    "efficiency": {
+      "precision_micro": 0.1927,
+      "recall_micro": 0.4326,
+      "f1_micro": 0.2667,
+      "f1_macro": 0.2579,
+      "exact_match_rate": 0.039,
+      "tp": 122,
+      "fp": 511,
+      "fn": 160
+    }
+  },
+  "examples": [
+    {
+      "input_head": "Title:Copper-Bismuth Bimetallic Microspheres for Selective Electrocatalytic Reduction of CO2 to Formate\nAbstract:main observation and conclusion Electrocatalytic carbon dioxide red",
+      "reference": "{\"materials\": [\"Copper-Bismuth\"], \"products\": [\"Microspheres\", \"Formate\"], \"efficiency\": [\"95% is obtained at -0.93 V versus reversible hydrogen electrode\"]}",
+      "prediction": "```json\n{\n  \"materials\": [\"Copper\", \"Bismuth\"],\n  \"products\": [\"Formate\"],\n  \"efficiency\": [\"90%\", \"95%\", \"95%\"]\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "Copper-Bismuth",
+          "pred": "Copper Bismuth",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "Microspheres Formate",
+          "pred": "Formate",
+          "f1": 0.6667
+        },
+        "efficiency": {
+          "ref": "95% is obtained at -0.93 V versus reversible hydrogen electrode",
+          "pred": "90% 95% 95%",
+          "f1": 0.1667
+        }
+      }
+    },
+    {
+      "input_head": "Title:Understanding How Atomic Sulfur Controls the Selectivity of the Electroreduction of CO2 to Formic Acid on Metallic Cu Surfaces\nAbstract:Electrochemical conversion of CO2 with",
+      "reference": "{\"materials\": [\"Cu\"], \"products\": [\"Formic Acid\"], \"efficiency\": []}",
+      "prediction": "```json\n{\n  \"materials\": [\"Cu\", \"S\"],\n  \"products\": [\"formic acid\", \"HCOOH\"],\n  \"efficiency\": []\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu",
+          "pred": "Cu S",
+          "f1": 0.6667
+        },
+        "products": {
+          "ref": "Formic Acid",
+          "pred": "formic acid HCOOH",
+          "f1": 0.8
+        },
+        "efficiency": {
+          "ref": "",
+          "pred": "",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "input_head": "NeWTitle:Electrochemical carbon dioxide reduction on copper-zinc alloys: ethanol and ethylene selectivity analysis\n\nAbstract:The electrochemical conversion of CO2 to ethanol and et",
+      "reference": "{\"materials\": [\"copper-zinc\"], \"products\": [], \"efficiency\": [\"25%\"]}",
+      "prediction": "```json\n{\n  \"materials\": [\"Cu\", \"Zn\", \"Cu9Zn1\", \"Cu3Zn1\", \"Cu2Zn1\"],\n  \"products\": [\"ethanol\", \"ethylene\"],\n  \"efficiency\": [\"25%\", \"11%\"]\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "copper-zinc",
+          "pred": "Cu Zn Cu9Zn1 Cu3Zn1 Cu2Zn1",
+          "f1": 0.0
+        },
+        "products": {
+          "ref": "",
+          "pred": "ethanol ethylene",
+          "f1": 0.0
+        },
+        "efficiency": {
+          "ref": "25%",
+          "pred": "25% 11%",
+          "f1": 0.6667
+        }
+      }
+    },
+    {
+      "input_head": "Title:Unique copper and reduced graphene oxide nanocomposite toward the efficient electrochemical reduction of carbon dioxide\nAbstract:The electrochemical reduction of CO2 to usefu",
+      "reference": "{\"materials\": [\"copper and reduced graphene oxide nanocomposite\"], \"products\": [\"HCOOH\", \"unique nanocomposite consisting of Cu nanoparticles (NPs) and reduced graphene oxide (rGO) supported on a Cu substrate\"], \"efficiency\": []}",
+      "prediction": "```json\n{\n  \"materials\": [\"Cu nanoparticles\", \"reduced graphene oxide\"],\n  \"products\": [\"CO\", \"HCOOH\", \"CH4\"],\n  \"efficiency\": [\"76.6%\", \"Faradaic efficiency\"]\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "copper and reduced graphene oxide nanocomposite",
+          "pred": "Cu nanoparticles reduced graphene oxide",
+          "f1": 0.5455
+        },
+        "products": {
+          "ref": "HCOOH unique nanocomposite consisting of Cu nanoparticles (NPs) and reduced graphene oxide (rGO) supported on a Cu substrate",
+          "pred": "CO HCOOH CH4",
+          "f1": 0.1
+        },
+        "efficiency": {
+          "ref": "",
+          "pred": "76.6% Faradaic efficiency",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "input_head": "Title:Cu2Sb decorated Cu nanowire arrays for selective electrocatalytic CO2 to CO conversion\nAbstract:The advancement of cost-effective and selective electrocatalyst towards CO2 to",
+      "reference": "{\"materials\": [\"Cu2Sb\"], \"products\": [\"CO\", \"The improving selectivity for CO could be attributed to the bimetallic effect and nanowire arrays structure\"], \"efficiency\": [\"86.5%\"]}",
+      "prediction": "```json\n{\n  \"materials\": [\"Cu\", \"Cu2Sb\", \"Cu nanowire arrays\"],\n  \"products\": [\"CO\", \"HCOO-\"],\n  \"efficiency\": [\"86.5%\", \"-0.90 V vs. RHE\"]\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu2Sb",
+          "pred": "Cu Cu2Sb Cu nanowire arrays",
+          "f1": 0.4
+        },
+        "products": {
+          "ref": "CO The improving selectivity for CO could be attributed to the bimetallic effect and nanowire arrays structure",
+          "pred": "CO HCOO-",
+          "f1": 0.1176
+        },
+        "efficiency": {
+          "ref": "86.5%",
+          "pred": "86.5% -0.90 V vs. RHE",
+          "f1": 0.3333
+        }
+      }
+    },
+    {
+      "input_head": "NeWTitle:Fabrication of Cu (100) facet-enhanced ionic liquid/copper hybrid catalysis via one-step electro-codeposition for CO2ER toward C-2\n\nAbstract:Electrochemical reduction of C",
+      "reference": "{\"materials\": [\"Cu\"], \"products\": [\"Under the excellent synergy between Cu and AFIL\", \"Cu-IL/GDL exhibits higher faradaic efficiency\"], \"efficiency\": [\"40.67%\"]}",
+      "prediction": "```json\n{\n  \"materials\": [\"Cu\", \"AFIL\"],\n  \"products\": [\"ethylene (C2H4)\", \"C2 (C2H4 and C2H5OH)\"],\n  \"efficiency\": [\"40.67%\", \"61.39%\"]\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu",
+          "pred": "Cu AFIL",
+          "f1": 0.6667
+        },
+        "products": {
+          "ref": "Under the excellent synergy between Cu and AFIL Cu-IL/GDL exhibits higher faradaic efficiency",
+          "pred": "ethylene (C2H4) C2 (C2H4 and C2H5OH)",
+          "f1": 0.1053
+        },
+        "efficiency": {
+          "ref": "40.67%",
+          "pred": "40.67% 61.39%",
+          "f1": 0.6667
+        }
+      }
+    },
+    {
+      "input_head": "NeWTitle:Cu Modified TiO2 Catalyst for Electrochemical Reduction of Carbon Dioxide to Methane\n\nAbstract:Electrochemical reduction of CO2 (ECO2R) is gaining attention as a promising",
+      "reference": "{\"materials\": [\"Cu Modified TiO2\"], \"products\": [\"a Cu-TiO2 composite catalyst consisting of CuOx clusters or Cu nanoparticles (CuNPs)\", \"which are isolated on the TiO2 grain surface\"], \"efficiency\": [\"70%\"]}",
+      "prediction": "```json\n{\n  \"materials\": [\"Cu\", \"TiO2\"],\n  \"products\": [\"CH4\", \"CO\", \"HCOOH\"],\n  \"efficiency\": [\"70%\"]\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu Modified TiO2",
+          "pred": "Cu TiO2",
+          "f1": 0.8
+        },
+        "products": {
+          "ref": "a Cu-TiO2 composite catalyst consisting of CuOx clusters or Cu nanoparticles (CuNPs) which are isolated on the TiO2 grain surface",
+          "pred": "CH4 CO HCOOH",
+          "f1": 0.0
+        },
+        "efficiency": {
+          "ref": "70%",
+          "pred": "70%",
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "input_head": "NeWTitle:Vertical Cu Nanoneedle Arrays Enhance the Local Electric Field Promoting C-2 Hydrocarbons in the CO2 Electroreduction\n\nAbstract:Electrocatalytic reduction of CO2 to multic",
+      "reference": "{\"materials\": [\"Cu\"], \"products\": [\"the very high and local electric fields achieved by an ordered Cu nanoneedle array leads to the accumulation of K+ ions\", \"which benefit both *CO adsorption and C-C coupling\"], \"efficiency\": [\"59%\"]}",
+      "prediction": "```json\n{\n  \"materials\": [\"Cu nanoneedle arrays\", \"Cu\"],\n  \"products\": [\"multicarbon products\"],\n  \"efficiency\": [\"59%\", \"20%\"]\n}\n```",
+      "field_scores": {
+        "materials": {
+          "ref": "Cu",
+          "pred": "Cu nanoneedle arrays Cu",
+          "f1": 0.5
+        },
+        "products": {
+          "ref": "the very high and local electric fields achieved by an ordered Cu nanoneedle array leads to the accumulation of K+ ions which benefit both *CO adsorption and C-C coupling",
+          "pred": "multicarbon products",
+          "f1": 0.0
+        },
+        "efficiency": {
+          "ref": "59%",
+          "pred": "59% 20%",
+          "f1": 0.6667
+        }
+      }
+    }
+  ]
+}

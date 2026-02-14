@@ -1,0 +1,219 @@
+{
+  "timestamp": "2026-02-10T08:34:52",
+  "data_file": "data/instruction_tuning_data.json",
+  "val_ratio": 0.2,
+  "seed": 42,
+  "val_size": 154,
+  "base_model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "adapter_path": "lora_checkpoints",
+  "metrics": {
+    "materials": {
+      "precision_micro": 0.625,
+      "recall_micro": 0.5569,
+      "f1_micro": 0.589,
+      "f1_macro": 0.7006,
+      "exact_match_rate": 0.3247,
+      "tp": 225,
+      "fp": 135,
+      "fn": 179
+    },
+    "products": {
+      "precision_micro": 0.2199,
+      "recall_micro": 0.3379,
+      "f1_micro": 0.2664,
+      "f1_macro": 0.214,
+      "exact_match_rate": 0.0065,
+      "tp": 471,
+      "fp": 1671,
+      "fn": 923
+    },
+    "efficiency": {
+      "precision_micro": 0.1983,
+      "recall_micro": 0.2518,
+      "f1_micro": 0.2219,
+      "f1_macro": 0.2237,
+      "exact_match_rate": 0.0,
+      "tp": 71,
+      "fp": 287,
+      "fn": 211
+    }
+  },
+  "examples": [
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: Copper-Bismuth; Products: Microspheres , Formate; Efficiency: 95% is obtained at -0.93 V versus reversible hydrogen electrode.",
+      "prediction": "Materials: Copper-Bismuth; Products: Formate, bimetallic Cu-Bi electrocatalyst exhibits high activity and selectivity with the Faradic efficiency over 90% in a wide potential window.; Efficiency: 95%.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "copper-bismuth;",
+          "pred": "copper-bismuth;",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "microspheres , formate;",
+          "pred": "formate, bimetallic cu-bi electrocatalyst exhibits high activity and selectivity with the faradic efficiency over 90% in a wide potential window.;",
+          "f1": 0.087
+        },
+        "efficiency": {
+          "ref": "95% is obtained at -0.93 v versus reversible hydrogen electrode.",
+          "pred": "95%.<|end|>",
+          "f1": 0.1667
+        }
+      }
+    },
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: Cu ; Products: Formic Acid.",
+      "prediction": "Materials: Cu; Products: Formic Acid, sulfur.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "cu ;",
+          "pred": "cu;",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "formic acid.",
+          "pred": "formic acid, sulfur.<|end|>",
+          "f1": 0.6667
+        },
+        "efficiency": {
+          "ref": "",
+          "pred": "",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: copper-zinc; Efficiency: 25%.",
+      "prediction": "Materials: CuZn; Products: the local atomic arrangement, which was supported by density functional theory calculations.; Efficiency: 9.2.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "copper-zinc;",
+          "pred": "cuzn;",
+          "f1": 0.0
+        },
+        "products": {
+          "ref": "",
+          "pred": "the local atomic arrangement, which was supported by density functional theory calculations.;",
+          "f1": 0.0
+        },
+        "efficiency": {
+          "ref": "25%.",
+          "pred": "9.2.<|end|>",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: copper and reduced graphene oxide nanocomposite; Products: HCOOH , unique nanocomposite consisting of Cu nanoparticles (NPs) and reduced graphene oxide (rGO) supported on a Cu substrate.",
+      "prediction": "Materials: Cu nanoparticles (NPs) and reduced graphene oxide (rGO) ; Products: CO, HCOOH and CH4; Efficiency: 76.6%.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "copper and reduced graphene oxide nanocomposite;",
+          "pred": "cu nanoparticles (nps) and reduced graphene oxide (rgo) ;",
+          "f1": 0.5714
+        },
+        "products": {
+          "ref": "hcooh , unique nanocomposite consisting of cu nanoparticles (nps) and reduced graphene oxide (rgo) supported on a cu substrate.",
+          "pred": "co, hcooh and ch4;",
+          "f1": 0.1905
+        },
+        "efficiency": {
+          "ref": "",
+          "pred": "76.6%.<|end|>",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: Cu2Sb; Products: CO , The improving selectivity for CO could be attributed to the bimetallic effect and nanowire arrays structure; Efficiency: 86.5%.",
+      "prediction": "Materials: Cu2Sb; Products: CO, it achieves a high Faraday efficiency (FE) of 86.5% for CO; Efficiency: 86.5%.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "cu2sb;",
+          "pred": "cu2sb;",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "co , the improving selectivity for co could be attributed to the bimetallic effect and nanowire arrays structure;",
+          "pred": "co, it achieves a high faraday efficiency (fe) of 86.5% for co;",
+          "f1": 0.1538
+        },
+        "efficiency": {
+          "ref": "86.5%.",
+          "pred": "86.5%.<|end|>",
+          "f1": 0.6667
+        }
+      }
+    },
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: Cu; Products: Under the excellent synergy between Cu and AFIL, Cu-IL/GDL exhibits higher faradaic efficiency; Efficiency: 40.67%.",
+      "prediction": "Materials: Cu (100) facet-enhanced ionic liquid/copper hybrid catalysis; Products: CO2ER, C2H4, C2H5OH; Efficiency: 61.39%.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "cu;",
+          "pred": "cu (100) facet-enhanced ionic liquid/copper hybrid catalysis;",
+          "f1": 0.2
+        },
+        "products": {
+          "ref": "under the excellent synergy between cu and afil, cu-il/gdl exhibits higher faradaic efficiency;",
+          "pred": "co2er, c2h4, c2h5oh;",
+          "f1": 0.0
+        },
+        "efficiency": {
+          "ref": "40.67%.",
+          "pred": "61.39%.<|end|>",
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: Cu Modified TiO2; Products: a Cu-TiO2 composite catalyst consisting of CuOx clusters or Cu nanoparticles (CuNPs), which are isolated on the TiO2 grain surface; Efficiency: 70%.",
+      "prediction": "Materials: Cu Modified TiO2; Products: CuNPs, which are isolated on the TiO2 grain surface; Efficiency: 70%.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "cu modified tio2;",
+          "pred": "cu modified tio2;",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "a cu-tio2 composite catalyst consisting of cuox clusters or cu nanoparticles (cunps), which are isolated on the tio2 grain surface;",
+          "pred": "cunps, which are isolated on the tio2 grain surface;",
+          "f1": 0.6429
+        },
+        "efficiency": {
+          "ref": "70%.",
+          "pred": "70%.<|end|>",
+          "f1": 0.6667
+        }
+      }
+    },
+    {
+      "instruction": "Identify the electrocatalyst materials, synthesis methods, products, and efficiency metrics from the following text.",
+      "reference": "Materials: Cu ; Products: the very high and local electric fields achieved by an ordered Cu nanoneedle array leads to the accumulation of K+ ions, which benefit both *CO adsorption and C-C coupling.; Efficiency: 59%.",
+      "prediction": "Materials: Cu; Products: C-2 Hydrocarbons; Efficiency: 59%.<|end|>",
+      "field_scores": {
+        "materials": {
+          "ref": "cu ;",
+          "pred": "cu;",
+          "f1": 1.0
+        },
+        "products": {
+          "ref": "the very high and local electric fields achieved by an ordered cu nanoneedle array leads to the accumulation of k+ ions, which benefit both *co adsorption and c-c coupling.;",
+          "pred": "c-2 hydrocarbons;",
+          "f1": 0.0667
+        },
+        "efficiency": {
+          "ref": "59%.",
+          "pred": "59%.<|end|>",
+          "f1": 0.6667
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "pdf_file": "Nature Catalysis 2020,3,804-812.pdf",
+    "num_chunks": 14,
+    "merged": {
+      "materials": [
+        "copper nanowires",
+        "Cu-based catalysts"
+      ],
+      "products": [
+        "Cu(100) surface",
+        "the highest reported for any Cu-based catalyst",
+        "and a Faradaic efficiency of 70% at -1.1 V vs. RHE",
+        "for the Cu-based catalysts prepared in this study"
+      ],
+      "efficiency": [
+        "remarkably high",
+        "80%"
+      ]
+    }
+  }
+]

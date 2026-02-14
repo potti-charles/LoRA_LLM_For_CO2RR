@@ -154,10 +154,10 @@ class NerProcessor(DataProcessor):
         return self._create_examples(
             self._read_tsv(os.path.join(data_dir, "new_dev.txt")), "dev")
 
-    def get_test_examples(self, data_dir):
+    def get_test_examples(self, data_dir, test_file="new_test.txt"):
         """See base class."""
         return self._create_examples(
-            self._read_tsv(os.path.join(data_dir, "new_test.txt")), "test")
+            self._read_tsv(os.path.join(data_dir, test_file)), "test")
 
     def get_labels(self):
         return ["O",  "B-method", "I-method", "B-material", "I-material", "B-product", "I-product", "B-Faradaicefficiency", "I-Faradaicefficiency", "[CLS]", "[SEP]"]
@@ -370,6 +370,7 @@ def main():
                              "Positive power of 2: static loss scaling value.\n")
     parser.add_argument('--server_ip', type=str, default='', help="Can be used for distant debugging.")
     parser.add_argument('--server_port', type=str, default='', help="Can be used for distant debugging.")
+    parser.add_argument('--test_file', type=str, default='new_test.txt', help="Test filename.")
     args = parser.parse_args()
 
     if args.server_ip and args.server_port:
@@ -545,7 +546,7 @@ def main():
         if args.eval_on == "dev":
             eval_examples = processor.get_dev_examples(args.data_dir)
         elif args.eval_on == "test":
-            eval_examples = processor.get_test_examples(args.data_dir)
+            eval_examples = processor.get_test_examples(args.data_dir, args.test_file)
         else:
             raise ValueError("eval on dev or test set only")
         #for eval_example in eval_examples:
@@ -583,6 +584,7 @@ def main():
 
             with torch.no_grad():
                 logits = model(input_ids, segment_ids, input_mask,valid_ids=valid_ids,attention_mask_label=l_mask)
+
 
             logits = torch.argmax(F.log_softmax(logits,dim=2),dim=2)
             logits = logits.detach().cpu().numpy()
